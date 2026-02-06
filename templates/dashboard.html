@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Nexus ERP</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <div class="logo">Nexus ERP</div>
+
+            <ul class="sidebar-nav">
+                <li class="nav-item active">
+                    <span>📊</span> Overview
+                </li>
+                <li class="nav-item">
+                    <span>👥</span> Users
+                </li>
+                <li class="nav-item">
+                    <span>⚙️</span> Settings
+                </li>
+                <li class="nav-item">
+                    <span>🔒</span> Security Audit
+                </li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                <h1 style="margin: 0; font-size: 1.5rem;">Dashboard</h1>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <div
+                        style="width: 32px; height: 32px; background: #238636; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                        A</div>
+                    <span style="color: var(--text-secondary);">admin@startup.io</span>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-label">Total Users</div>
+                    <div class="stat-value">8,421</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Active Sessions</div>
+                    <div class="stat-value" style="color: #2ea043;">1,204</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Server Status</div>
+                    <div class="stat-value">99.9%</div>
+                </div>
+            </div>
+
+            <h2 class="section-title">Recent System Activity</h2>
+            <div class="activity-list">
+                <div class="activity-item">
+                    <span>New user registration (ID: 8421)</span>
+                    <span style="color: var(--text-secondary);">2 mins ago</span>
+                </div>
+                <div class="activity-item">
+                    <span>Database backup completed</span>
+                    <span style="color: var(--text-secondary);">1 hour ago</span>
+                </div>
+                <div class="activity-item">
+                    <span>Security constraint updated</span>
+                    <span style="color: var(--text-secondary);">3 hours ago</span>
+                </div>
+            </div>
+
+            <!-- FLAG HIDDEN HERE -->
+            <div id="system_config_debug" style="display: none;" data-conf="PAYL0AD{1nsp3ct_4nd_1nj3ct}"></div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+
+</html>
